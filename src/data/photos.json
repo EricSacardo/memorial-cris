@@ -1,0 +1,110 @@
+[
+  {
+    "id": "1",
+    "src": "/images/1.jpeg",
+    "alt": "Cris de camiseta preta em um ambiente interno.",
+    "caption": "Retrato do Cris",
+    "width": 1080,
+    "height": 1440,
+    "position": "50% 35%"
+  },
+  {
+    "id": "2",
+    "src": "/images/2.jpeg",
+    "alt": "Cris de camisa azul, com árvores e luzes ao fundo.",
+    "caption": "Uma noite ao ar livre",
+    "width": 1080,
+    "height": 1440,
+    "position": "50% 30%"
+  },
+  {
+    "id": "3",
+    "src": "/images/3.jpeg",
+    "alt": "Cris ao lado de uma bateria eletrônica, com uma baqueta na mão.",
+    "caption": "Perto da música",
+    "width": 1186,
+    "height": 1599,
+    "position": "50% 45%"
+  },
+  {
+    "id": "4",
+    "src": "/images/4.jpeg",
+    "alt": "Cris em uma escadaria colorida, segurando a mão de quem fotografa.",
+    "caption": "De mãos dadas",
+    "width": 1204,
+    "height": 1600,
+    "position": "50% 35%"
+  },
+  {
+    "id": "5",
+    "src": "/images/5.jpeg",
+    "alt": "Cris em uma área externa à noite, perto de uma construção iluminada.",
+    "caption": "Um registro à noite",
+    "width": 723,
+    "height": 1599,
+    "position": "30% 45%"
+  },
+  {
+    "id": "6",
+    "src": "/images/6.jpeg",
+    "alt": "Cris de camisa polo escura sob um teto claro.",
+    "caption": "Um retrato do cotidiano",
+    "width": 720,
+    "height": 1600,
+    "position": "50% 30%"
+  },
+  {
+    "id": "7",
+    "src": "/images/7.jpeg",
+    "alt": "Cris em uma área externa iluminada, com uma piscina ao fundo.",
+    "caption": "Entre luzes",
+    "width": 723,
+    "height": 1599,
+    "position": "50% 45%"
+  },
+  {
+    "id": "8",
+    "src": "/images/8.jpeg",
+    "alt": "Cris sorrindo e fazendo um gesto com a mão em uma área externa.",
+    "caption": "Um sorriso ao ar livre",
+    "width": 723,
+    "height": 1599,
+    "position": "50% 40%"
+  },
+  {
+    "id": "9",
+    "src": "/images/9.jpeg",
+    "alt": "Cris sorrindo diante de uma construção de madeira.",
+    "caption": "Um momento de passeio",
+    "width": 1186,
+    "height": 1599,
+    "position": "40% 60%"
+  },
+  {
+    "id": "10",
+    "src": "/images/10.jpeg",
+    "alt": "Cris de boné e mochila em uma cozinha.",
+    "caption": "De boné e mochila",
+    "width": 1080,
+    "height": 1440,
+    "position": "50% 55%"
+  },
+  {
+    "id": "11",
+    "src": "/images/11.jpeg",
+    "alt": "Cris de boné preto sorrindo e fazendo um gesto com a mão.",
+    "caption": "Sorriso e descontração",
+    "width": 1204,
+    "height": 1600,
+    "position": "50% 55%"
+  },
+  {
+    "id": "familia",
+    "src": "/images/familia.jpeg",
+    "alt": "Fotografia em grupo enviada pela família para o memorial.",
+    "caption": "Uma lembrança em família",
+    "width": 1200,
+    "height": 1600,
+    "position": "50% 50%"
+  }
+]

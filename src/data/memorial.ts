@@ -1,0 +1,62 @@
+/** Conteúdo editorial baseado apenas nas informações fornecidas pela família. */
+export const memorial = {
+  name: "Cristian Douglas Piovesan",
+  shortName: "Cris",
+  title: "Para Sempre, Cris",
+  domain: "https://cristiandopi.com.br",
+  birth: {
+    isoDate: "1988-12-18",
+    date: "18 de dezembro de 1988",
+    shortDate: "18.12.1988",
+    city: "Cascavel, Paraná",
+    timeKnown: true,
+    time: "11h00",
+    mapReferenceTime: "11h00",
+    mapNote: "Mapa calculado para as 11h00, horário de nascimento informado pela família. As estrelas são representadas mesmo sob a luz do dia.",
+  },
+  passing: {
+    isoDate: "2026-01-19",
+    date: "19 de janeiro de 2026",
+    shortDate: "19.01.2026",
+    city: "Foz do Iguaçu, Paraná",
+    time: "17h45",
+    mapNote: "Posições das estrelas às 17h45. A representação mostra o céu calculado, mesmo com a luz do dia.",
+  },
+  openingLine: "Entre tantas possibilidades de ser, ele escolheu viver.",
+  biography: [
+    "Cris amava viver. Estava sempre disponível e topava uma nova ideia, por mais inesperada que fosse. Gostava de conhecer, descobrir e compartilhar o que encontrava pelo caminho.",
+    "Formado em Publicidade e Propaganda, escolheu trabalhar na recepção de hotéis porque gostava do contato humano: conversar, conhecer novas pessoas e se aproximar de outras culturas. Falava inglês fluentemente, sabia espanhol e alemão, além de um pouco de francês e italiano.",
+    "Livros, filmes, música e jogos faziam parte do seu mundo. O Conde de Monte Cristo era seu livro e filme favorito. Amava toda a saga Metal Gear Solid, Path of Exile e os universos dos RPGs. No rock e no metal, Metallica tinha um lugar especial.",
+  ],
+  interests: [
+    {
+      id: "encontros",
+      title: "Cada pessoa, uma história",
+      description: "A conversa na recepção, um novo idioma, outra cultura. Conhecer pessoas era uma das coisas de que mais gostava.",
+      detail: "Inglês · espanhol · alemão · francês · italiano",
+    },
+    {
+      id: "mundos",
+      title: "Mundos para explorar",
+      description: "Metal Gear Solid, Path of Exile e RPGs. Aventuras que também criaram amizades, conversas e lembranças compartilhadas.",
+      detail: "Metal Gear Solid · Path of Exile · RPGs",
+    },
+    {
+      id: "historias",
+      title: "Uma história favorita",
+      description: "Entre livros e filmes, O Conde de Monte Cristo ocupava um lugar especial: era seu favorito nas páginas e na tela.",
+      detail: "O Conde de Monte Cristo",
+    },
+  ],
+  music: {
+    title: "Algumas lembranças têm som.",
+    description: "Metallica, Gabriel o Pensador, Rammstein e muitas décadas de rock e metal faziam parte da trilha sonora do Cris.",
+    featuredTrack: "Nothing Else Matters",
+    featuredArtist: "Metallica",
+    featuredNote: "A música que a família escolheu para a cerimônia de despedida.",
+    artists: ["Metallica", "Gabriel o Pensador", "Rammstein"],
+    playlistName: "TUT",
+    playlistUrl: "https://open.spotify.com/playlist/7vcavs6zf0eYz9CjHrnKei",
+  },
+  closingLine: "Não existe partida para aqueles que permanecem eternamente em nossos corações",
+} as const;

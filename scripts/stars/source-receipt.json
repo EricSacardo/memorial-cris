@@ -1,0 +1,21 @@
+{
+  "retrieved_date": "2026-11-30",
+  "original_downloads": {
+    "hygdata_v41.csv": {
+      "bytes": 33932548,
+      "sha256": "d9f69fd86bbf90a4e4d52b4c5c53eacfa6dfc0bfdef85bfd94f095e0bebe4ebd"
+    },
+    "astronomy_engine.py": {
+      "bytes": 434433,
+      "sha256": "41248c7b1edbf9d11119528eef7455a6dc55abde9f1aab40d363015e956c1729"
+    },
+    "constellations.lines.json": {
+      "bytes": 27136,
+      "sha256": "294f66bef5d5cf50b1e17f16d2efa1d97a15131612c68dd935adef6e7373e13c"
+    },
+    "tz-southamerica.txt": {
+      "bytes": 97517,
+      "sha256": "dd32d2456de3313a2e0325e84bf721a2311c1719e3c615565c48a51cbdd6dbb6"
+    }
+  }
+}

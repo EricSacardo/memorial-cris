@@ -1,0 +1,14 @@
+node_modules/
+.next/
+out/
+.local/
+.cris-update-backups/
+.wrangler/
+.dev.vars
+.dev.vars.*
+.env*
+!.env.example
+*.tsbuildinfo
+backup-cris.sql
+*.log
+.DS_Store

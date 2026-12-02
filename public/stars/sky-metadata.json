@@ -1,0 +1,126 @@
+{
+  "maps": [
+    {
+      "id": "birth",
+      "file": "sky-birth.svg",
+      "title": "O céu de quando tudo começou",
+      "city": "Cascavel, Paraná, Brasil",
+      "latitude": -24.956,
+      "longitude": -53.455,
+      "local_datetime": "1988-12-18T11:00:00",
+      "time_is_reference": false,
+      "time_source": "Horário de nascimento informado pela família: 11h00 da manhã.",
+      "explanation": "Posições das estrelas em 18/12/1988 às 11h00 locais, horário de nascimento informado pela família, com o horário de verão de 1988 (UTC−02). Era dia: este mapa mostra as posições calculadas das estrelas, não a visibilidade delas à luz do Sol.",
+      "coordinates_source": "https://ungegn.un.org/dashboard/cities/details?id=866",
+      "timezone": "America/Sao_Paulo",
+      "resolved_local_datetime": "1988-12-18T11:00:00-02:00",
+      "utc_datetime": "1988-12-18T13:00:00+00:00",
+      "utc_offset_hours": -2.0,
+      "catalog_stars": 2865,
+      "plotted_stars": 1448,
+      "magnitude_limit": 5.5,
+      "sun_altitude_degrees": 55.722,
+      "apparent_local_sidereal_time_hours": 15.26024387,
+      "projection": "Azimuthal equidistant, zenith at centre; north top, east left, south bottom, west right (view looking up)",
+      "calculation": "HYG J2000 XYZ + linear 3D proper motion; Astronomy Engine EQJ→HOR (precession/nutation/sidereal rotation); airless geometric altitude >= 0°",
+      "limitations": [
+        "City reference coordinates, not a verified address or birthplace.",
+        "UTC approximates UT1. No stellar annual parallax or annual aberration correction.",
+        "No atmospheric refraction, terrain, clouds, extinction or light pollution.",
+        "Star marker sizes are stylised from catalogue magnitudes. No planets, Moon or Sun plotted.",
+        "Constellation line geometry is J2000 and rotated to the observation date; line endpoints ignore the negligible proper-motion correction."
+      ],
+      "map_and_catalog_license": "CC BY-SA 4.0",
+      "sources": [
+        {
+          "name": "HYG Database 4.1 — David Nash / Astronomy Nexus",
+          "url": "https://github.com/astronexus/HYG-Database/blob/main/hyg/README.md",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "Astronomy Engine — Don Cross",
+          "url": "https://github.com/cosinekitty/astronomy",
+          "license": "MIT"
+        },
+        {
+          "name": "Constellation lines — d3-celestial / Olaf Frohn",
+          "url": "https://github.com/ofrohn/d3-celestial/blob/master/data/constellations.lines.json",
+          "license": "BSD-3-Clause"
+        },
+        {
+          "name": "IANA Time Zone Database — America/Sao_Paulo",
+          "url": "https://github.com/eggert/tz/blob/main/southamerica"
+        },
+        {
+          "name": "US Naval Observatory — sidereal time and horizon coordinates",
+          "url": "https://aa.usno.navy.mil/faq/GAST"
+        }
+      ],
+      "svg_sha256": "de2946e41074d730288bc8514af22879e3e252e9632bc733ee1a43d697cb1237",
+      "svg_bytes": 231490
+    },
+    {
+      "id": "farewell",
+      "file": "sky-farewell.svg",
+      "title": "O céu da sua passagem",
+      "city": "Foz do Iguaçu, Paraná, Brasil",
+      "latitude": -25.548,
+      "longitude": -54.588,
+      "local_datetime": "2026-01-19T17:45:00",
+      "time_is_reference": false,
+      "explanation": "Posições das estrelas em 19/01/2026 às 17h45 locais (UTC−03). O Sol ainda estava acima do horizonte: este mapa mostra as posições calculadas, não a visibilidade das estrelas à luz do dia.",
+      "coordinates_source": "https://ungegn.un.org/dashboard/cities/details?id=893",
+      "timezone": "America/Sao_Paulo",
+      "resolved_local_datetime": "2026-01-19T17:45:00-03:00",
+      "utc_datetime": "2026-01-19T20:45:00+00:00",
+      "utc_offset_hours": -3.0,
+      "catalog_stars": 2865,
+      "plotted_stars": 1540,
+      "magnitude_limit": 5.5,
+      "sun_altitude_degrees": 22.509,
+      "apparent_local_sidereal_time_hours": 1.06122725,
+      "projection": "Azimuthal equidistant, zenith at centre; north top, east left, south bottom, west right (view looking up)",
+      "calculation": "HYG J2000 XYZ + linear 3D proper motion; Astronomy Engine EQJ→HOR (precession/nutation/sidereal rotation); airless geometric altitude >= 0°",
+      "limitations": [
+        "City reference coordinates, not a verified address or birthplace.",
+        "UTC approximates UT1. No stellar annual parallax or annual aberration correction.",
+        "No atmospheric refraction, terrain, clouds, extinction or light pollution.",
+        "Star marker sizes are stylised from catalogue magnitudes. No planets, Moon or Sun plotted.",
+        "Constellation line geometry is J2000 and rotated to the observation date; line endpoints ignore the negligible proper-motion correction."
+      ],
+      "map_and_catalog_license": "CC BY-SA 4.0",
+      "sources": [
+        {
+          "name": "HYG Database 4.1 — David Nash / Astronomy Nexus",
+          "url": "https://github.com/astronexus/HYG-Database/blob/main/hyg/README.md",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "Astronomy Engine — Don Cross",
+          "url": "https://github.com/cosinekitty/astronomy",
+          "license": "MIT"
+        },
+        {
+          "name": "Constellation lines — d3-celestial / Olaf Frohn",
+          "url": "https://github.com/ofrohn/d3-celestial/blob/master/data/constellations.lines.json",
+          "license": "BSD-3-Clause"
+        },
+        {
+          "name": "IANA Time Zone Database — America/Sao_Paulo",
+          "url": "https://github.com/eggert/tz/blob/main/southamerica"
+        },
+        {
+          "name": "US Naval Observatory — sidereal time and horizon coordinates",
+          "url": "https://aa.usno.navy.mil/faq/GAST"
+        }
+      ],
+      "svg_sha256": "0e22bf69790df7ef187d71ed0fc1f585f3907d8247673948c680f927c10b7dde",
+      "svg_bytes": 259026
+    }
+  ],
+  "input_hashes": {
+    "astronomy_engine.py": "41248c7b1edbf9d11119528eef7455a6dc55abde9f1aab40d363015e956c1729",
+    "hyg-bright-stars.csv": "75d16db5782409bd90a11b35fdae5ef7c8b27e3601c8b9c2b5b0968b78a2985d",
+    "constellations.lines.json": "294f66bef5d5cf50b1e17f16d2efa1d97a15131612c68dd935adef6e7373e13c"
+  }
+}

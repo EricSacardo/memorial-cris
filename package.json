@@ -1,0 +1,40 @@
+{
+  "name": "para-sempre-cris",
+  "version": "2.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Memorial de Cristian Douglas Piovesan — cristiandopi.com.br",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:ui": "next dev --hostname 127.0.0.1 --port 3001",
+    "build": "next build",
+    "start": "node scripts/local-server.mjs",
+    "setup": "node scripts/setup-admin.mjs",
+    "typecheck": "tsc --noEmit",
+    "test:backend": "node --test tests/backend.test.mjs",
+    "test:migrations": "node --test tests/migrations.test.mjs",
+    "test:update": "node --test tests/update-project.test.mjs",
+    "test": "npm run typecheck && npm run test:backend && npm run test:migrations && npm run test:update",
+    "deploy": "npm run build && wrangler deploy",
+    "db:prod": "wrangler d1 migrations apply cris-memorial --remote",
+    "backup:prod": "wrangler d1 export cris-memorial --remote --output=backup-cris.sql"
+  },
+  "dependencies": {
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "lucide-react": "latest",
+    "@fontsource/cormorant-garamond": "latest",
+    "@fontsource/manrope": "latest"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "@types/node": "^24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "wrangler": "4.169.1"
+  }
+}

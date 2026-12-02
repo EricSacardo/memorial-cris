@@ -1,0 +1,25 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "para-sempre-cris",
+	"main": "src/server/worker.js",
+	"compatibility_date": "2026-11-30",
+	"assets": {
+		"directory": "./out",
+		"binding": "ASSETS",
+		"run_worker_first": [
+			"/api/*",
+			"/media/*"
+		]
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "cris-memorial",
+			"database_id": "816e90d1-6fc1-459b-b627-28bdea923bff",
+			"migrations_dir": "migrations"
+		}
+	],
+	"vars": {
+		"TURNSTILE_SITE_KEY": "0x4AAAAAAGc8LA8corl_GA_W"
+	}
+}

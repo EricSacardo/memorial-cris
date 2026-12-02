@@ -1,0 +1,20 @@
+{
+  "timezone_checks": "passed",
+  "projection_orientation_checks": "passed",
+  "horizontal_transform_checks": [
+    {
+      "map": "birth",
+      "stars_above_horizon": 1448,
+      "cross_check_max_error_degrees": 4.618527782440651e-14,
+      "usno_sidereal_difference_seconds": 0.02212780870536335,
+      "sun_altitude_degrees": 55.722
+    },
+    {
+      "map": "farewell",
+      "stars_above_horizon": 1540,
+      "cross_check_max_error_degrees": 5.684341886080802e-14,
+      "usno_sidereal_difference_seconds": 0.009632075003196405,
+      "sun_altitude_degrees": 22.509
+    }
+  ]
+}
