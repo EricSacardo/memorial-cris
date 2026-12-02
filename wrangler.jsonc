@@ -1,6 +1,19 @@
 {
 	"$schema": "node_modules/wrangler/config-schema.json",
 	"name": "para-sempre-cris",
+
+	 "workers_dev": true,
+	"routes": [
+    {
+      "pattern": "cristiandopi.com.br",
+      "custom_domain": true
+    },
+    {
+      "pattern": "www.cristiandopi.com.br",
+      "custom_domain": true
+    }
+  ],
+
 	"main": "src/server/worker.js",
 	"compatibility_date": "2026-11-30",
 	"assets": {
